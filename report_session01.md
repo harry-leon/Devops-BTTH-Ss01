@@ -3,7 +3,7 @@
 
 > **Học viên:** Hà Thúc Quốc Hùng  
 > **Mã sinh viên / Account:** harry-leon  
-> **Repository:** [Devops-Ss02-Ex01](https://github.com/harry-leon/Devops-Ss02-Ex01)  
+> **Repository:** [Devops-BTTH-Ss01](https://github.com/harry-leon/Devops-BTTH-Ss01)  
 > **Môi trường thực nghiệm:** Ubuntu 22.04 LTS (WSL2 Linux Kernel)  
 > **Dự án triển khai:** QuickBite Microservices (`user-service`)
 

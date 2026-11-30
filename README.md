@@ -2,8 +2,8 @@
 ## Chủ Đề: Quản Trị Phân Quyền Least Privilege, Xây Dựng Shell Script Fail-Fast & Chẩn Đoán Mạng
 
 > **Môn học:** Quản trị Hệ thống & Triển khai Linux / DevOps  
-> **Phiên học:** Session 02 - Exercise 01 (`Ss02-Ex01`)  
-> **Repository:** [Devops-Ss02-Ex01](https://github.com/harry-leon/Devops-Ss02-Ex01)  
+> **Phiên học:** Bài Tập Thực Hành Tổng Hợp - Session 01 (`Devops-BTTH-Ss01`)  
+> **Repository:** [Devops-BTTH-Ss01](https://github.com/harry-leon/Devops-BTTH-Ss01)  
 > **Người thực hiện:** Hà Thúc Quốc Hùng  
 > **Môi trường thực nghiệm:** Ubuntu 22.04 LTS (WSL 2 trên Windows 11)  
 > **Dịch vụ triển khai:** QuickBite Microservices (`user-service`)
